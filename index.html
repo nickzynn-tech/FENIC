@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="FENIC: desafios de lógica, criptografia e associação.">
+  <title>FENIC | Cifra de César</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-blue" aria-hidden="true"></div>
+  <div class="ambient ambient-purple" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="system-state"><i></i> SISTEMA ONLINE</span>
+    <span class="step-counter" id="step-counter">ETAPA 01 <b>/ 03</b></span>
+  </header>
+
+  <main class="main-content">
+    <section class="challenge-screen" id="challenge-screen" aria-live="polite">
+      <!-- O desafio atual é inserido diretamente aqui. Não existe lobby inicial. -->
+    </section>
+  </main>
+
+  <div class="transition-overlay" id="transition-overlay" aria-hidden="true">
+    <div class="transition-grid"></div>
+    <div class="transition-content">
+      <div class="transition-orbit"><span></span><i></i></div>
+      <p class="transition-kicker" id="transition-kicker">VALIDAÇÃO CONCLUÍDA</p>
+      <h2 id="transition-title">ACESSO LIBERADO</h2>
+      <p id="transition-description">Preparando o próximo desafio...</p>
+      <div class="transition-progress"><span></span></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
