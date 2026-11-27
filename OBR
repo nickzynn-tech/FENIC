@@ -10,3 +10,39 @@ Os eixos conectados a servos fazendo o movimento de abrir as portas.
 (ver como conectar o arduino com a mesa e o trambolho na parede ou area elevada da mesa)
 Terceira hipotese (caso não tenha literalmente nenhuma outra coisa):
 aumentar a mesa com papelão, deixando ele oco, nessa parte oca, o walkie talkie estará la, provavelmente colocando os fios debaixo da mesa
+
+
+INÍCIO
+
+    INICIALIZAR ARDUINO
+    INICIALIZAR BOTÃO
+    INICIALIZAR SERVO
+
+    DEFINIR ESTADO = AGUARDANDO_ROBO
+
+    ENQUANTO SISTEMA LIGADO:
+
+        SE ESTADO = AGUARDANDO_ROBO:
+
+            AGUARDAR PRESSIONAMENTO DO BOTÃO
+
+            SE BOTÃO PRESSIONADO:
+                ESTADO = CONFIRMANDO_CHEGADA
+
+        SE ESTADO = CONFIRMANDO_CHEGADA:
+
+            CONFIRMAR SINAL DO BOTÃO
+
+            SE SINAL VÁLIDO:
+                ESTADO = ABRINDO_CAIXA
+
+        SE ESTADO = ABRINDO_CAIXA:
+
+            ACIONAR MECANISMO DO SERVO
+            AGUARDAR CONFIRMAÇÃO DA ABERTURA
+
+            ESTADO = CAIXA_ABERTA
+
+        SE ESTADO = CAIXA_ABERTA:
+
+            MANTER SISTEMA EM ESTADO DE ABERTURA
