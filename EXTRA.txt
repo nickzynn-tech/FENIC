@@ -1,0 +1,90 @@
+Organização dos desafios da Mostra STEAM
+A proposta é que os desafios sejam difíceis o suficiente para consumir o tempo dos participantes, mas que suas regras sejam compreensíveis. Cada etapa deve exigir uma habilidade diferente, mantendo a imersão na história da nave e da inteligência artificial.
+
+A sequência será composta por sete desafios, sendo o quinto responsável por revelar uma passagem secreta que dará acesso aos quatro desafios finais.
+Desafio 1: Cifra de César 🔐
+Dificuldade: Alta
+Tempo estimado: 3 a 5 minutos
+
+Os participantes encontrarão uma mensagem criptografada utilizando a Cifra de César. Diferentemente de uma cifra simples, o deslocamento utilizado não será informado diretamente.
+
+O grupo deverá interpretar as pistas disponíveis no ambiente para descobrir quantas posições as letras foram deslocadas. Depois de identificar o padrão, deverá decodificar a mensagem e descobrir a informação necessária para avançar.
+
+O objetivo é exigir raciocínio lógico, interpretação e conhecimento de padrões.
+Desafio 2: As 10 Chaves 🔑
+Dificuldade: Média/alta
+Tempo estimado: 3 a 5 minutos
+
+Os participantes encontrarão dez chaves, mas apenas uma será capaz de abrir o cadeado.
+
+A inteligência artificial fornecerá recomendações sobre qual chave utilizar, mas suas indicações não serão necessariamente confiáveis. Os jogadores deverão desconfiar das informações fornecidas e observar características físicas das chaves, como marcas, coloração e sinais de desgaste.
+
+O objetivo é encontrar a chave correta por meio da observação e investigação, sem depender exclusivamente da inteligência artificial.
+Desafio 3: Painel Elétrico ⚡
+Dificuldade: Média/alta
+Tempo estimado: 3 a 5 minutos
+
+Os participantes encontrarão um painel elétrico com diversos fios de cobre desconectados.
+
+O objetivo será identificar quais fios precisam ser conectados e realizar as conexões corretamente, enrolando as extremidades para mantê-las presas.
+
+Quando todas as conexões estiverem corretas, o mecanismo será ativado, indicando que o sistema elétrico da nave foi restabelecido.
+
+O desafio exigirá atenção, raciocínio e habilidade manual.
+Desafio 4: Quebra-cabeça da mensagem 🧩
+Dificuldade: Média/alta
+Tempo estimado: 3 a 5 minutos
+
+Os participantes encontrarão uma série de papéis cortados em formatos irregulares, formando partes de um documento.
+
+Esses fragmentos deverão ser organizados e encaixados corretamente até reconstruírem uma mensagem completa.
+
+A frase formada apresentará uma informação importante para a continuidade da missão, indicando o próximo objetivo dos participantes.
+
+O desafio exigirá observação, cooperação e capacidade de associação entre os fragmentos.
+Desafio 5: Os cinco pendrives e a porta secreta 💾
+Dificuldade: Média
+Tempo estimado: 2 a 4 minutos
+
+Os participantes encontrarão um painel contendo cinco entradas para pendrives. Ao inserir os cinco dispositivos, o sistema será ativado e exibirá uma mensagem na tela.
+
+Após a mensagem aparecer, uma sequência de LEDs começará a acender, indicando um caminho específico pelo cenário da nave.
+
+Os LEDs conduzirão os participantes até uma porta secreta, que dará acesso a uma nova área contendo os quatro desafios finais.
+
+Essa etapa funcionará como uma transição entre a primeira parte da experiência e a parte final da missão, aumentando a sensação de descoberta e exploração.
+Resumo da sequência
+1. Cifra de César
+   
+   3–5 minutos · Dificuldade alta
+   
+   Decifrar uma mensagem e descobrir a informação escondida.
+2. 10 Chaves
+   
+   3–5 minutos · Dificuldade média/alta
+   
+   Identificar a chave correta entre dez opções.
+3. Painel Elétrico
+   
+   3–5 minutos · Dificuldade média/alta
+   
+   Reconectar os fios para restabelecer o sistema.
+4. Quebra-cabeça
+   
+   3–5 minutos · Dificuldade média/alta
+   
+   Reconstruir um documento e revelar sua mensagem.
+5. Cinco Pendrives
+   
+   2–4 minutos · Dificuldade média
+   
+   Ativar o painel e descobrir a passagem secreta.
+6. Porta secreta
+   
+   Transição para a etapa final
+   
+   Acesso à área dos quatro desafios finais.
+
+Observação: os tempos são estimativas para cada desafio, não garantias. A sequência apresentada detalha os cinco primeiros momentos da experiência; os outros dois desafios da missão continuam sendo parte da estrutura geral, mas não foram especificados aqui.
+
+A proposta é que a dificuldade aumente gradualmente, alternando criptografia, investigação, habilidade manual e cooperação. Assim, os participantes não terão a sensação de estar resolvendo o mesmo tipo de enigma repetidamente. 🚀
